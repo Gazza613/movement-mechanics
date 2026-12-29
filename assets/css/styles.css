@@ -208,6 +208,13 @@ section { position: relative; padding: 110px 0; }
   .nav-cta .btn-outline { display: none; }
 }
 
+/* Small laptops: tighten the header so the Login button fits */
+@media (min-width: 981px) and (max-width: 1100px) {
+  .nav-links { gap: 22px; }
+  .nav-cta { gap: 12px; }
+  .nav-cta .btn-sm { padding: 12px 16px; }
+}
+
 /* ---------- Preloader ---------- */
 #preloader {
   position: fixed; inset: 0; z-index: 10000;
