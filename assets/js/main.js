@@ -7,7 +7,7 @@ window.MM_CONFIG = {
   whatsappNumber: "27728232784", // 072 823 2784
   phoneDisplay: "072 823 2784",
   phoneHref: "tel:+27728232784",
-  contactEmail: "movementmechanics.sa@gmail.com"
+  contactEmail: "info@movementmechanics.co.za"
 };
 
 document.addEventListener("DOMContentLoaded", function () {
