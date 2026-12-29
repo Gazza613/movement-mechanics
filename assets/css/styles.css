@@ -90,7 +90,7 @@ section { position: relative; padding: 110px 0; }
 }
 .eyebrow::before {
   content: '';
-  width: 22px;
+  width: 10px;
   height: 2px;
   background: var(--lime);
   display: inline-block;
@@ -304,7 +304,7 @@ section { position: relative; padding: 110px 0; }
   font-size: 0.78rem; font-weight: 700; letter-spacing: 3px; color: var(--lime);
   display: flex; align-items: center; gap: 10px; margin-bottom: 26px;
 }
-.hero-tag::before { content: ''; width: 34px; height: 2px; background: var(--lime); }
+.hero-tag::before { content: ''; width: 14px; height: 2px; background: var(--lime); }
 .hero h1 { margin-bottom: 24px; }
 .hero h1 .outline { -webkit-text-stroke: 1.5px var(--white); color: transparent; }
 .hero-sub { font-size: 1.1rem; max-width: 540px; margin-bottom: 38px; }
